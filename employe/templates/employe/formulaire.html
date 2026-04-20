@@ -1,0 +1,16 @@
+{% extends 'employe/base.html' %}
+
+
+{% block content %}
+
+<form method="post" class="flex flex-col space-y-4">
+    {% csrf_token %}
+    {{ form.nom}}
+    {{ form.email}}
+    {{ form.poste}}
+    {{ form.salaire}}
+    
+    <button type="submit" class="btn btn-primary ">Enregistrer</button>
+
+{% endblock %}
+

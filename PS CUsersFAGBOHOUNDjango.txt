@@ -1,0 +1,117 @@
+PS C:\Users\FAGBOHOUN\Django> 
+PS C:\Users\FAGBOHOUN\Django> env\Scripts\activated(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& c:\Users\FAGBOHOUN\Django\env\Scripts\Activate.ps1)
+env\Scripts\activated : Le module «env» n’a pas pu être 
+chargé. Pour plus d’informations, exécutez la commande «
+Import-Module env».
+Au caractère Ligne:1 : 1
++ env\Scripts\activated(Set-ExecutionPolicy -Scope Process  
+-ExecutionPo ...
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (env\Scripts  
+   \activated:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CouldNotAutoLoadModule        
+
+(env) PS C:\Users\FAGBOHOUN\Django> 
+(env) PS C:\Users\FAGBOHOUN\Django> env\Scripts\activate    
+(env) PS C:\Users\FAGBOHOUN\Django> pip install django      
+Collecting django
+  Downloading django-6.0.4-py3-none-any.whl.metadata (3.9 kB)
+Collecting asgiref>=3.9.1 (from django)
+  Downloading asgiref-3.11.1-py3-none-any.whl.metadata (9.3 kB)
+Collecting sqlparse>=0.5.0 (from django)
+  Downloading sqlparse-0.5.5-py3-none-any.whl.metadata (4.7 kB)
+Collecting tzdata (from django)
+  Downloading tzdata-2026.1-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading django-6.0.4-py3-none-any.whl (8.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 12.0 MB/s  0:00:00
+Downloading asgiref-3.11.1-py3-none-any.whl (24 kB)
+Downloading sqlparse-0.5.5-py3-none-any.whl (46 kB)
+ango
+Successfully installed asgiref-3.11.1 django-6.0.4 sqlparse-0.5.5 tzdata-20261
+
+[notice] A new release of pip is available: 25.3 -> 26.0.1       
+
+[notice] A new release of pip is available: 25.3 -> 26.0.1   [notice] A new release of pip is available: 25.3 -> 26.0.1 [notice] A new release of pip is available: 25.3 -> 26.0.[notice] A new release of pip is available: 25.3 -> 26.0.1 
+[notice] To update, run: python.exe -m pip install --upgrade pip
+(env) PS C:\Users\FAGBOHOUN\Django> django-admin startproject employe_project .
+(env) PS C:\Users\FAGBOHOUN\Django> python manage.py startapp employe
+(env) PS C:\Users\FAGBOHOUN\Django> python manage.py makemigrations
+Migrations for 'employe':
+  employe\migrations\0001_initial.py
+    + Create model Employe
+(env) PS C:\Users\FAGBOHOUN\Django> pyhton manage.py migrate
+pyhton : Le terme «pyhton» n'est pas reconnu comme nom 
+d'applet de commande, fonction, fichier de script ou       
+programme exécutable. Vérifiez l'orthographe du nom, ou    
+si un chemin d'accès existe, vérifiez que le chemin        
+d'accès est correct et réessayez.
+Au caractère Ligne:1 : 1
++ pyhton manage.py migrate
++ ~~~~~~
+    + CategoryInfo          : ObjectNotFound: (pyhton:Str  
+   ing) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException     
+
+(env) PS C:\Users\FAGBOHOUN\Django> python manage.py migrate
+Operations to perform:
+  Apply all migrations: admin, auth, contenttypes, employe, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK     
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK  
+  Applying auth.0009_alter_user_last_name_max_length... OK 
+  Applying auth.0010_alter_group_name_max_length... OK     
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying employe.0001_initial... OK
+  Applying sessions.0001_initial... OK
+(env) PS C:\Users\FAGBOHOUN\Django> python manage.py createsuperuser
+Username (leave blank to use 'fagbohoun'): pierrefag
+Email address: 
+Password: 
+Password (again):
+Superuser created successfully.
+(env) PS C:\Users\FAGBOHOUN\Django> python manage.py runserver
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 20, 2026 - 19:04:28
+Django version 6.0.4, using settings 'employe_project.settings'
+Starting development server at http://127.0.0.1:8000/      
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+[20/Apr/2026 19:05:18] "GET / HTTP/1.1" 200 12068
+Not Found: /favicon.ico
+[20/Apr/2026 19:05:19] "GET /favicon.ico HTTP/1.1" 404 2217
+[20/Apr/2026 19:05:52] "GET /admin HTTP/1.1" 301 0
+[20/Apr/2026 19:05:52] "GET /admin/ HTTP/1.1" 302 0
+[20/Apr/2026 19:05:52] "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4080
+[20/Apr/2026 19:05:53] "GET /static/admin/css/base.css HTTP/1.1" 200 23100
+[20/Apr/2026 19:05:53] "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 3538
+[20/Apr/2026 19:05:53] "GET /static/admin/css/responsive.css HTTP/1.1" 200 16273
+[20/Apr/2026 19:05:53] "GET /static/admin/css/login.css HTTP/1.1" 200 951
+[20/Apr/2026 19:05:53] "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[20/Apr/2026 19:05:53] "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[20/Apr/2026 19:05:53] "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[20/Apr/2026 19:06:08] "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+[20/Apr/2026 19:06:08] "GET /admin/ HTTP/1.1" 200 7092
+[20/Apr/2026 19:06:08] "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+[20/Apr/2026 19:06:08] "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 593
+[20/Apr/2026 19:06:08] "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 978
+[20/Apr/2026 19:08:15] "POST /admin/logout/ HTTP/1.1" 200 3475
+[20/Apr/2026 19:08:18] "GET /admin/ HTTP/1.1" 302 0
+[20/Apr/2026 19:08:18] "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4080
+[20/Apr/2026 19:08:27] "GET / HTTP/1.1" 200 12068
